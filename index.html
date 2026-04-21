@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Refresher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>My Simple Webpage</h1>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+</nav>
+
+<main>
+  <section>
+    <h2>My List</h2>
+    <ul>
+      <li>Learn HTML</li>
+      <li>Learn CSS</li>
+      <li>Learn JavaScript</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Interactive Section</h2>
+    <p id="text">Click the button below</p>
+    <button onclick="changeText()">Click Me</button>
+
+    <h3>Counter</h3>
+    <p id="counter">0</p>
+    <button onclick="increment()">Add</button>
+  </section>
+
+  <section>
+    <h2>Contact Form</h2>
+    <form onsubmit="validateForm(event)">
+      <input type="text" id="name" placeholder="Enter your name"><br><br>
+      <input type="email" id="email" placeholder="Enter your email"><br><br>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="message"></p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 My Website</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
